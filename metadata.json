@@ -1,0 +1,6 @@
+{
+  "name": "Masader",
+  "description": "Student platform for organizing university courses and sharing study resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
